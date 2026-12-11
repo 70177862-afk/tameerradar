@@ -41,14 +41,14 @@ export function CategoryTiles() {
   return (
     <section aria-labelledby="categories-title" className="container-page py-8 sm:py-12">
       <h2 id="categories-title">{t.categories.title}</h2>
-      <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-6">
+      <ul className="mt-6 grid auto-rows-fr grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-6">
         {CATEGORIES.map(({ key }) => {
           const Icon = ICONS[key];
           return (
             <li key={key}>
               <Link
                 href={`/browse?category=${key}`}
-                className="border-border bg-card text-secondary shadow-card hover:shadow-card-hover flex min-h-28 flex-col items-center justify-center gap-3 rounded-xl border p-4 text-center font-semibold transition-shadow"
+                className="border-border bg-card text-secondary shadow-card hover:shadow-card-hover flex h-full min-h-32 flex-col items-center justify-start gap-3 rounded-xl border p-4 text-center font-semibold transition-shadow"
               >
                 <span className="bg-primary/20 flex size-12 items-center justify-center rounded-full">
                   <Icon className="size-6" aria-hidden="true" />
